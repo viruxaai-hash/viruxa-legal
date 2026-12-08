@@ -29,7 +29,7 @@
     <header><div class="logo">V</div><div class="brand">Vift AI</div></header>
     <div class="card">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 10 November 2026</p>
+      <p class="updated">Last updated: 8 December 2026</p>
 
       <p>Vift AI is operated by <strong>BrainyBolt</strong>, House No. 5, Paivazhi Junction, Kulanada, Pathanamthitta, Kerala 689503, India (<a href="mailto:support@brainybolt.net">support@brainybolt.net</a>).</p>
 
@@ -60,9 +60,7 @@
         File vault on your phone, encrypted, and are never uploaded. A copy you save out carries no date,
         time, place or phone details, only the name "Vift AI". The microphone is used only while you record
         a video, to record its sound, and is asked for the first time you record one; if you refuse, the
-        video records without sound. Vift AI never listens at any other time. The hidden-camera finder looks
-        at the camera picture on your phone only; nothing it sees is kept or sent unless you take a photo,
-        which goes into your File vault.</li>
+        video records without sound. Vift AI never listens at any other time.</li>
         <li><strong>QR codes.</strong> A code you scan, or a screenshot of one, is read on your phone. The
         picture and the code's text are not stored or sent; for a link, only its host name is checked
         online, as described below.</li>
@@ -83,19 +81,26 @@
         <li><strong>Vift AI's browser.</strong> Pages you open in it are checked before they open,
         as above. Searches go straight to DuckDuckGo, not to us. When you close the browser, its
         cookies, sign-ins and cache are deleted, and Vift AI keeps no history of what you visited.
-        Files you choose to download are saved to your Download folder. Android's built-in web
-        engine may also check pages with Google Safe Browsing.</li>
+        Files you choose to download go into your File vault, or to your Download folder if you choose
+        that in the browser's settings. Android's built-in web engine may also check pages with Google
+        Safe Browsing.</li>
         <li><strong>Usage counts, with nothing that identifies you.</strong> To learn where people
         stop between opening Vift AI and buying a plan, a new installation tells our server when it
-        first opens, finishes the introduction, opens the plans screen, taps Subscribe, starts a
-        purchase, and completes one, with the name of the plan for the last three. Each step is sent
-        at most once per installation (once per plan for the last three), and only by installations
-        that began on version 1.3.2 or later.
+        first opens, finishes the introduction, opens the plans screen, is asked to sign in before
+        buying, taps Subscribe, starts a purchase, and completes one, with the name of the plan for the
+        last four. Each step is sent at most once per installation (once per plan for the last four),
+        and only by installations that began on version 1.3.2 or later (the sign-in step from 1.4.0).
         Nothing else goes with it: no device identifier, account, message, file or link. Our server
         adds one to a count for that day and keeps only the counts. Your internet address reaches our
         server, as it does for any connection; for these counts it is used only to limit how often
         one caller can send, is held in the server's memory, and is never stored with the
         counts.</li>
+        <li><strong>A check that the app is genuine.</strong> From time to time the app asks Google
+        Play to confirm that it is the unmodified Vift AI and that the phone passes Google's own device
+        checks. Google Play gives the app a sealed answer, which the app sends to our server with your
+        device identifier; our server asks Google to open it and keeps only the result (genuine,
+        modified or unknown) and when it was checked, with your device's subscription record. The
+        result does not turn any feature on or off.</li>
       </ul>
       <p>There is no path in Vift AI that sends your message text, your files, your photos or
       your videos to us.</p>
@@ -105,17 +110,32 @@
         <li><strong>A device identifier</strong> — a per-device id used to remember which
         device holds a subscription. No account, email or phone number is required to use
         Vift AI.</li>
-        <li><strong>Account data, if you create one</strong> — an email address or mobile
-        number, and a securely hashed password. An account exists only so a subscription
-        you already bought can be restored onto a new phone.</li>
+        <li><strong>Account data, if you create one</strong> — you can make an account with an
+        email address and a password (we email you a code to confirm the address), or with Google
+        sign-in, which gives us your Google email address and name. Older accounts may use a mobile
+        number. Passwords are stored only as a secure hash. A plan needs an account: it belongs to you
+        rather than to one phone, and runs only while you are signed in. Your first sign-in can also
+        start the free trial (below).</li>
         <li><strong>Subscription status</strong> — whether a plan is active, and when it
         expires. Payments are handled entirely by Google Play; we never see your card.</li>
+        <li><strong>An app-integrity result</strong> — genuine, modified or unknown, and when it
+        was checked, kept with your device's subscription record (see "What is sent to us").</li>
         <li><strong>Findings you have not yet acted on</strong> — stored on your device so
         the app can show them to you. This does not leave your phone.</li>
         <li><strong>Usage counts</strong> — daily totals of the steps described under "What is
         sent to us", not linked to you or to your device.</li>
         <li><strong>Crash and performance data</strong>, if you opt in.</li>
       </ul>
+
+      <h2>The free trial</h2>
+      <p>The first time you sign in to the app, with Google or with an email account, you get the
+      Cortex plan free for 24 hours: all five shields and the Browser, QR scanner, File vault and
+      Camera. Nothing is charged, no payment details are asked for, and nothing renews. Each account
+      and each phone can have the trial once. To keep it to once, we store two one-way fingerprints:
+      one made from your account's email address and one from your phone's device identifier, each
+      computed with a secret key only our server holds. They are not linked to your account or to any
+      other record, and your email or device identifier cannot be read back from them; our server can
+      only check whether a given email or phone has already had the trial.</p>
 
       <h2>What we never collect</h2>
       <ul>
@@ -138,6 +158,13 @@
         <li><strong>Google Play</strong> handles all payments and subscriptions. We
         receive only whether a subscription is active and when it ends.</li>
         <li><strong>RevenueCat</strong> verifies purchase receipts on our behalf.</li>
+        <li><strong>Google sign-in</strong>, if you choose it, tells us your Google email address and
+        name.</li>
+        <li><strong>Google Play Integrity</strong> gives the answer described under "What is sent to
+        us". Google reads information about the app and the phone to give it, under Google's own
+        privacy policy.</li>
+        <li><strong>Brevo</strong> sends the emails we send you, such as a sign-up or password-reset
+        code. It receives your email address and that email.</li>
         <li><strong>Threat-intelligence services</strong> may be queried with a hash, a
         package name or a site's host name to check whether something is already known to be
         malicious. We send only the indicator being checked.</li>
@@ -150,7 +177,8 @@
 
       <h2>Deleting your data</h2>
       <p>Settings → Delete my data removes your subscription record from our servers
-      permanently. Uninstalling the app removes everything held on your device. If you
+      permanently. We keep the two free-trial fingerprints described above, and use them only to stop a
+      second free trial. Uninstalling the app removes everything held on your device. If you
       created an account, deleting it also removes its associated records. You may
       request access to or deletion of your data under GDPR, CCPA and India's DPDP Act
       where those apply.</p>
@@ -158,8 +186,9 @@
       <h2>How long we keep data</h2>
       <p>Threat events are deleted automatically after 90 days, and sender reports after at most
       180 days. Account and subscription records are kept until you delete them. The daily usage
-      counts contain nothing about you and are kept as totals. Everything on your phone is removed
-      when you uninstall.</p>
+      counts contain nothing about you and are kept as totals. Free-trial fingerprints are kept for as
+      long as the free trial is offered, including after you delete your data or your account.
+      Everything on your phone is removed when you uninstall.</p>
 
       <h2>Where data is processed</h2>
       <p>Our servers are run by Render and Neon and may be located outside your country, including
