@@ -29,57 +29,67 @@
     <header><div class="logo">V</div><div class="brand">Vift AI</div></header>
     <div class="card">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 23 December 2026</p>
+      <p class="updated">Last updated: 28 December 2026</p>
 
       <p>Vift AI is operated by <strong>BrainyBolt</strong>, House No. 5, Paivazhi Junction, Kulanada, Pathanamthitta, Kerala 689503, India (<a href="mailto:support@viftaistudio.com">support@viftaistudio.com</a>).</p>
 
       <p><strong>Most analysis happens on your device.</strong> This policy says exactly
-      what leaves it, and exactly what does not. Where the two differ we describe the
-      difference rather than round it off.</p>
+      what leaves it, and exactly what does not.</p>
 
       <h2>What stays on your phone, always</h2>
       <ul>
-        <li><strong>Every file we scan.</strong> Files are checked entirely on your
-        device. Their contents are never uploaded, and neither are their names.</li>
+        <li><strong>Every file we scan.</strong> Files are checked on your
+        device. Their contents are never uploaded, and neither are their names, except the name of a flagged
+        file in your reports (see "Reports" below).</li>
         <li><strong>Every message you check.</strong> When you share or paste a message
         (an SMS, WhatsApp, email or anything else) into Message Shield, it is checked on
-        your device. The text is never sent to us. Vift AI does not read your inbox or your
+        your device. The text is never sent to us, only the names of sites in it, and words that look like one, as described
+        below. Vift AI does not read your inbox or your
         incoming texts, and it cannot modify or delete a message.</li>
         <li><strong>Privacy Watch.</strong> Which apps can reach your camera, microphone,
         location, SMS and files — and which apps can read your screen or your
-        notifications — is read from your phone's own records and stays there.</li>
+        notifications — is read from your phone's own records and stays there. File Shield's
+        own check of your apps is separate, and is described below.</li>
         <li><strong>Payment Scam Guard.</strong> Detecting that another app can see or
-        control your screen during a call or a payment happens on your device. No call is recorded and no call
-        details are uploaded.</li>
+        control your screen during a call or a payment happens on your device. No call is recorded, and no
+        caller's number is uploaded. The name of the app a finding was about is kept in your reports (see "Reports"
+        below).</li>
         <li><strong>File vault.</strong> Files you add to the File vault, and files you open in it, stay on
         your phone. They are encrypted with a key held by your phone's secure key store, are never uploaded,
         are not included in backups or in transfers to a new phone, and are deleted if you uninstall Vift AI.
-        Before a file is added or opened, Vift AI checks it for known malware on your phone; nothing about it
-        is sent anywhere.</li>
+        Before a file is added or opened, Vift AI checks it for known malware on your phone; this check sends nothing anywhere.</li>
         <li><strong>Camera.</strong> Photos and videos you take with Vift AI's camera go straight into your
         File vault on your phone, encrypted, and are never uploaded. A copy you save out carries no date,
         time, place or phone details, only the name "Vift AI". The microphone is used only while you record
         a video, to record its sound, and is asked for the first time you record one; if you refuse, the
         video records without sound. Vift AI never listens at any other time.</li>
-        <li><strong>QR codes.</strong> A code you scan, or a screenshot of one, is read on your phone. The
-        picture and the code's text are not stored or sent; for a link, only its host name is checked
-        online, as described below.</li>
+        <li><strong>QR codes.</strong> A code you scan, or a screenshot of one, is read on your phone. The picture and the code's text are not stored or sent. Only the names of sites in it are checked online,
+        and a link's site name is also kept in your reports, as described below.</li>
       </ul>
 
       <h2>What is sent to us</h2>
       <ul>
         <li><strong>Threat indicators.</strong> When a file is scanned,
-        its SHA-256 hash — a one-way fingerprint — is checked against known-malware
-        databases. The file's name is not sent for this check, and its contents never are; the file
-        cannot be reconstructed from a hash. Package names of flagged apps may be
-        checked the same way.</li>
+        its SHA-256 hash (a code worked out from the file, also called a fingerprint) may be sent to our server and
+        checked against known-malware databases. The file's name is not sent for this check, and its contents never
+        are; the file cannot be rebuilt from a hash. While File Shield is on, the apps on
+        your phone are checked with us too, except apps built into the phone's system that have never been updated: each app's name, package name (its
+        technical name, such as <code>com.example.app</code>), fingerprint, the permissions it asks for and whether it came from an app store are
+        sent to our server. Versions up to 1.4.0 send your device identifier with them; our server does not keep it with the list of apps. From this check, our server keeps an app's name, and why it was flagged, only if the app is on a list of known malware, and only for 90 days. The package name of a known harmful app
+        can stay longer, in our own list of known malware. Until December 2026 our server kept the name of any app that showed a warning sign, which ordinary apps can have too; those records are deleted after their 90 days as well. None of these records is linked to you or your phone. Your reports can hold the name of a flagged app too,
+        and they are kept with your account (see "Reports" below).</li>
         <li><strong>The host name of a link</strong> (for example <code>example.com</code>) in a
-        message you check or a QR code you scan, and of each site you open in Vift AI's browser, on
-        the Cortex plan, which includes online link checking. Never the message, never the sender,
-        and never the rest of the address. A host name is used only for that check; it is not kept
-        as a record of what you visited, except the few that go into your reports (see "Reports" below).</li>
+        message you check or a QR code you scan, and of each site you open, check or download from in Vift AI's browser, on the Cortex plan, which includes online link checking. Never the message, never the sender, and never the rest of the address, with two exceptions: the name of another site written in the address, and
+        words that look like a site's name (explained below). A host name is used only for that check; it is not kept
+        as a record of what you visited, except the ones that go into your reports (see "Reports" below).
+        Versions up to 1.4.0 also send that host name on the other paid plans, where our server refuses it and
+        keeps nothing. Words joined by a dot can be taken for a site and sent. In versions up to 1.4.0 this can happen in a
+        message, in a QR code, in the address of a page you open in Vift AI's browser and in what you search for
+        there: both halves of an email address, for example, or part of a phone number written with dots. In later versions it can happen only in a message, a QR code, or an email or payment link opened in the browser, and only when the last word is also a real web ending, such as .com or .no, as in
+        <code>clinic.no</code>. In every version, one word with a dot in it, typed alone in the browser's box, is
+        opened as an address, so it is sent too.</li>
         <li><strong>Vift AI's browser.</strong> Pages you open in it are checked before they open,
-        as above. Searches go straight to DuckDuckGo, not to us. When you close the browser, its
+        as above. Searches go straight to DuckDuckGo, not to us, except that a word with a dot in it can reach us, as above. When you close the browser, its
         cookies, sign-ins and cache are deleted, and Vift AI keeps no history of what you visited, only a list of the
         sites it stopped (see "Reports" below).
         Files you choose to download go into your File vault, or to your Download folder if you choose
@@ -88,9 +98,10 @@
         <li><strong>Reports, while you are signed in.</strong> The shields (all but Privacy Watch), the QR scanner
         and the browser keep a list on your phone of what they checked and found, with the date and time.
         While you are signed in, a shorter copy is kept with your account, so it is there on any phone you
-        sign in on: for File Shield, the name of a flagged file or app and why it was flagged; for the QR
-        scanner, the kind of code and a link's site name; for the browser, the names of the sites it stopped;
-        for Payment Scam Guard, the name of the app it was about; for Message Shield and Network Check, only
+        sign in on: for File Shield, the name of a flagged file or app and why it was flagged (which can name a site it links to or came from, a file inside a ZIP, or an app on your phone that it
+        pretends to be); for the QR scanner, the kind of code and a link's site name; for the browser, the names of the sites it stopped;
+        for Payment Scam Guard, the name of the app it was about and whether it was opened during a call, or
+        that a second screen was attached; for Message Shield and Network Check, only
         what kind of thing was found, never the message or the network's name; and how many things were
         checked and flagged each day. The names and reasons are stored encrypted. Deleting your account
         deletes them. If you never sign in, no reports are sent.</li>
@@ -112,22 +123,22 @@
         modified or unknown) and when it was checked, with your device's subscription record. The
         result does not turn any feature on or off.</li>
       </ul>
-      <p>There is no path in Vift AI that sends your message text, your files, your photos or
-      your videos to us.</p>
+      <p>Apart from site names, and words that look like one, nothing in Vift AI sends your message text, your files,
+        your photos or your videos to us.</p>
 
       <h2>What we collect</h2>
       <ul>
-        <li><strong>A device identifier</strong> — a per-device id used to remember which
-        device holds a subscription. No account, email or phone number is required to use
-        Vift AI.</li>
+        <li><strong>A device identifier</strong> — a per-device id used to remember which device holds a subscription. The app sends it to our server each time it starts, and from time to time in the background, with or without a plan, and our server keeps
+        it until you delete your data, even if you uninstall. File and link checks carry it, so that our server can see that the phone has
+        a plan; it is not kept with what was checked. No account, email or phone number is needed for Privacy Watch, the free shield.</li>
         <li><strong>Account data, if you create one</strong> — you can make an account with an
         email address and a password (we email you a code to confirm the address), or with Google
-        sign-in, which gives us your Google email address and name. Older accounts may use a mobile
+        sign-in, which gives us your Google email address and name. If you add a name to your profile, we keep that too; a profile photo stays on your phone.
+        Older accounts may use a mobile
         number. Passwords are stored only as a secure hash. A plan needs an account: it belongs to you
         rather than to one phone, and runs only while you are signed in. Your first sign-in can also
         start the free trial (below).</li>
-        <li><strong>Subscription status</strong> — whether a plan is active, and when it
-        expires. Payments are handled entirely by Google Play; we never see your card.</li>
+        <li><strong>Subscription status</strong> — which plan you have, whether it is active, and when it expires. Payments are handled entirely by Google Play; we never see your card.</li>
         <li><strong>An app-integrity result</strong> — genuine, modified or unknown, and when it
         was checked, kept with your device's subscription record (see "What is sent to us").</li>
         <li><strong>Findings you have not yet acted on</strong> — stored on your device so
@@ -135,7 +146,15 @@
         only while you are signed in.</li>
         <li><strong>Usage counts</strong> — daily totals of the steps described under "What is
         sent to us", not linked to you or to your device.</li>
-        <li><strong>Crash and performance data</strong>, if you opt in.</li>
+        <li><strong>Crash and performance data from Google Play</strong>, if your phone shares usage and diagnostics
+        with Google. Google Play then shows us when Vift AI crashed or ran slowly, with the phone's model and
+        Android version. The app itself sends us no crash reports.</li>
+        <li><strong>Server logs</strong>: for each request the app makes, except the usage counts, our server's log
+        notes your phone's internet address (IP address), the time and which part of the server was asked for. When
+        the app checks your plan or deletes your data, that includes your device identifier; after some account
+        steps, such as a failed sign-in or sign-up, or a password reset, a shortened form of your email address or
+        number. We use the log to keep the server working and to stop attacks. It is
+        deleted within 30 days.</li>
       </ul>
 
       <h2>The free trial</h2>
@@ -153,10 +172,10 @@
         <li>The contents of your files or photos.</li>
         <li>Your contacts.</li>
         <li>Your call history, or any recording of any call.</li>
-        <li>Your browsing in other apps or browsers. Vift AI does not filter or monitor web traffic.</li>
+        <li>Your browsing in other apps or browsers. Vift AI does not filter or monitor their web traffic.</li>
         <li>Sound from your microphone, except a video you record with Vift AI's camera, which stays
         on your phone.</li>
-        <li>The text of messages you did not personally submit for checking.</li>
+        <li>The text of your messages, including the ones you check. Only the names of sites in them, and words that look like one, are sent, as described above.</li>
       </ul>
 
       <h2>SMS permission</h2>
@@ -166,9 +185,12 @@
 
       <h2>Third parties</h2>
       <ul>
-        <li><strong>Google Play</strong> handles all payments and subscriptions. We
-        receive only whether a subscription is active and when it ends.</li>
-        <li><strong>RevenueCat</strong> verifies purchase receipts on our behalf.</li>
+        <li><strong>Google Play</strong> handles all payments and subscriptions. It shows us which plan was bought, when, the price and the order
+        number, and when the plan ends. We never see your card.</li>
+        <li><strong>RevenueCat</strong> handles purchases for us and checks that they are genuine. When the app starts,
+        with or without a plan, it gives RevenueCat your device identifier, your phone's make, model, Android
+        version and language, so that a purchase can be matched to your phone. RevenueCat also shows us when a phone
+        first and last opened the app, and in which country.</li>
         <li><strong>Google sign-in</strong>, if you choose it, tells us your Google email address and
         name.</li>
         <li><strong>Google Play Integrity</strong> gives the answer described under "What is sent to
@@ -176,9 +198,8 @@
         privacy policy.</li>
         <li><strong>Brevo</strong> sends the emails we send you, such as a sign-up or password-reset
         code. It receives your email address and that email.</li>
-        <li><strong>Threat-intelligence services</strong> may be queried with a hash, a
-        package name or a site's host name to check whether something is already known to be
-        malicious. We send only the indicator being checked.</li>
+        <li><strong>Threat-intelligence services</strong> may be queried with a hash or a site's host name to check whether something is already known to be
+        malicious. We send only that hash or name.</li>
         <li><strong>Public registers of website names</strong> (for example Verisign, for .com names) may be
         asked when a website's name was registered, so that Vift AI can warn you about very new websites.
         They get only the website's name, from our servers, with nothing that says who asked.</li>
@@ -187,24 +208,29 @@
       <h2>Where your data is stored</h2>
       <p>Findings, scan history and your shield settings are stored on your device.
       Vift AI is excluded from Android's automatic cloud backup, so none of it is copied
-      to your Google Drive. Subscription records, the daily usage counts and, while you are signed in, the
-      short copy of your reports are held on our servers.</p>
+      to your Google Drive. Your account details, the records of phones and plans, the free-trial fingerprints, the 90-day records from
+        checking installed apps, the daily usage counts, the server logs, any reports of scam senders from early versions of the app and,
+        once you have signed in, the short copy of your reports
+        are held on our servers.</p>
 
       <h2>Deleting your data</h2>
-      <p>Settings → Delete my data removes your subscription record from our servers
-      permanently. We keep the two free-trial fingerprints described above, and use them only to stop a
-      second free trial. Uninstalling the app removes everything held on your device. If you
-      created an account, deleting it also removes its associated records. You may
-      request access to or deletion of your data under GDPR, CCPA and India's DPDP Act
+      <p>Settings → Privacy &amp; data → Delete my data removes this phone's record from our servers and, if you are
+        signed in, your account and its reports too. If you have an account but are signed out, sign in first. If
+        you keep the app, it registers this phone again, with no plan, the next time it starts or contacts our server, which it can do
+        in the background. The button does not delete RevenueCat's record of this phone: if you have an account,
+        email us before you use the button and wait for our reply, and we will have that deleted too. Without an
+        account, we cannot tell which record is yours. We keep the two free-trial fingerprints described above, and use them only to stop a
+      second free trial. Uninstalling the app removes what Vift AI keeps inside the app, but not the records on our servers, and not
+        files you saved to your phone's own folders. You may request access to or deletion of your data under GDPR, CCPA and India's DPDP Act
       where those apply.</p>
 
       <h2>How long we keep data</h2>
-      <p>Threat events are deleted automatically after 90 days, and sender reports after at most
-      180 days. Account and subscription records are kept until you delete them. Reports kept with
-      your account are deleted with it; an account holds at most 4,000, and older ones make room. The daily usage
+      <p>Records from checking installed apps (see "Threat indicators" above) are deleted automatically after 90
+        days. Early versions of the app could report a scam sender to us; those reports are deleted after at most
+        180 days. Account and subscription records are kept until you delete them. Reports kept with
+      your account are deleted with it; an account holds at most 4,000 reports, and after that older ones are deleted. The daily usage
       counts contain nothing about you and are kept as totals. Free-trial fingerprints are kept for as
-      long as the free trial is offered, including after you delete your data or your account.
-      Everything on your phone is removed when you uninstall.</p>
+      long as the free trial is offered, including after you delete your data or your account.</p>
 
       <h2>Where data is processed</h2>
       <p>Our servers are run by Render and Neon and may be located outside your country, including
@@ -212,8 +238,7 @@
 
       <h2>Your rights</h2>
       <p>You may ask to access, correct or delete your data, withdraw consent, or nominate someone to
-      act for you (India's DPDP Act 2023, the GDPR and the CCPA, where they apply). We respond within
-      30 days. Grievances are acknowledged within 48 hours: write to
+      act for you (India's DPDP Act 2023, the GDPR and the CCPA, where they apply). We respond within 30 days, and delete an account within 7 days when you ask by email. Grievances are acknowledged within 48 hours: write to
       <a href="mailto:support@viftaistudio.com">support@viftaistudio.com</a> with the subject "Grievance".</p>
 
       <h2>Children</h2>
@@ -221,7 +246,9 @@
       if you believe a child has created an account, tell us and we will delete it.</p>
 
       <h2>Analytics and advertising</h2>
-      <p>The app contains no advertising and no analytics or session-recording SDK. The only usage information it sends is the anonymous counts and, while you are signed in, the daily totals in your reports. Both are described under "What is sent to us" and go to Vift AI's own server. Nothing is sold.</p>
+      <p>The app contains no advertising and no analytics or session-recording SDK. The usage information it sends us is the anonymous counts and, while you are signed in, the daily totals in
+        your reports. Both are described under "What is sent to us" and go to Vift AI's own server. RevenueCat,
+        which handles purchases, can also see when a phone opened the app (see "Third parties"). Nothing is sold.</p>
 
       <h2>Changes</h2>
       <p>If this policy changes in a way that affects what leaves your device, we will say

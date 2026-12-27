@@ -32,7 +32,7 @@
   <header>
     <div class="brand"><div class="dot">V</div><strong>Vift AI</strong></div>
     <h1>Data &amp; Compliance</h1>
-    <p class="dim">Last updated: 23 December 2026 &nbsp;·&nbsp; App: Vift AI (<code>com.viruxa.app</code>)</p>
+    <p class="dim">Last updated: 28 December 2026 &nbsp;·&nbsp; App: Vift AI (<code>com.viruxa.app</code>)</p>
   </header>
 
   <p>This page sets out, in one place, what Vift AI accesses on your phone, why, what leaves the phone,
@@ -40,17 +40,18 @@
 
   <h2>Permissions and why each is needed</h2>
   <ul>
-    <li><strong>All files access / storage</strong> — File Shield checks files as they arrive. File contents
-    never leave your phone; only a one-way fingerprint (SHA-256) may be checked online.</li>
+    <li><strong>All files access / storage</strong> — File Shield checks the files already on your phone, and new ones as they arrive. File contents
+    never leave your phone; only a one-way fingerprint (a code worked out from the file, called SHA-256; the file cannot be rebuilt from
+    it) may be checked online.</li>
     <li><strong>Query all packages</strong> — to check installed apps for malware, spyware and remote-access
     tools, and to show which apps hold sensitive permissions.</li>
-    <li><strong>Usage access</strong> — to show when an app last ran and to notice a payment app being
-    opened during a call. Not used for analytics.</li>
-    <li><strong>Phone state</strong> — to know a call is in progress (no numbers are read or uploaded).
-    <strong>Call screening</strong> (Android 10+, optional) — to check a call from a number not in your
-    contacts; Vift AI never blocks a call.</li>
+    <li><strong>Usage access</strong> — to show when an app last ran and, while Payment Scam Guard is on, to see which app you have open, so that it
+    can notice a payment app or a screen-sharing app, in a call or not. Not used for analytics.</li>
+    <li><strong>Phone state</strong> — to know a call is in progress (this permission is not used to read any number).</li>
+    <li><strong>Call screening</strong> (Android 10+, optional) — to check a call from a number not in your contacts. The number is read and remembered on your phone only,
+    and never uploaded. Vift AI never blocks a call.</li>
     <li><strong>Precise location</strong> — Android requires it to read whether your Wi-Fi is encrypted and
-    to list nearby networks. No location is ever stored or sent.</li>
+    to list nearby networks. Your phone's location is never stored or sent.</li>
     <li><strong>Notifications</strong> — to warn you. <strong>Camera</strong> — only when you choose to take a
     profile photo, scan a QR code, or use Vift AI's camera (Cortex). <strong>Microphone</strong> — asked the
     first time you record a video with Vift AI's camera, and used only for that video's sound.
@@ -60,16 +61,23 @@
 
   <h2>What leaves your phone</h2>
   <ul>
-    <li>A file's SHA-256 fingerprint (never the file), and a flagged app's package name and permissions.</li>
-    <li>The host name of a link in a message you choose to check or a QR code you scan, and of each site
-    you open in Vift AI's browser (Cortex). Never the message, and never the rest of the address.</li>
-    <li>While you are signed in, a short copy of your reports: the names of flagged files and apps, of sites
-    the browser stopped and of sites a scanned QR code leads to, fixed words for messages and networks, and
-    daily totals (see the Privacy Policy).</li>
-    <li>A device identifier and your plan status, so a plan works. Your account's email address if you
-    create one, and your name if you sign in with Google.</li>
-    <li>A one-way fingerprint of that email and of the device identifier, kept only so the free trial
-    is had once per account and once per phone.</li>
+    <li>A file's SHA-256 fingerprint (never the file) and, while File Shield is on, the name, package name,
+    fingerprint and permissions of the apps on your phone, except apps built into the phone's system that have never been updated,
+    and whether each came from an app store.</li>
+    <li>On the Cortex plan, the host name (the site's name, such as example.com) of a link in a message you choose
+    to check or a QR code you scan, and of each site you open, check or download from in Vift AI's browser.
+    Never the message, and never the rest of the address, except another site's name written in it. Words joined
+    by a dot can also be taken for a site's name. Versions up to 1.4.0 send the host name on the other paid
+    plans too, where our server refuses it (see the Privacy Policy).</li>
+    <li>While you are signed in, a short copy of your reports: the names of files and apps File Shield flagged, and why; the name of the app a Payment Scam Guard finding was about, and whether it was opened during a call, or that
+    a second screen was attached; the names of sites
+    the browser stopped; the kind of each QR code you scanned and a link's site name; for messages and networks, only what kind of thing was found, never the message or the network's name; and daily totals (see the Privacy Policy).</li>
+    <li>A device identifier, with or without a plan. Each time the app starts it goes to our server and, with your
+    phone's make, model, Android version and language, to RevenueCat, which handles purchases. It also goes to
+    our server with file and link checks, and with the check that the app is genuine. Your plan status. Your
+    account's email address if you create one, and your name if you add one or sign in with Google.</li>
+    <li>From that email and the device identifier our server makes two one-way fingerprints, kept only so that each
+    account and each phone gets the free trial once.</li>
     <li>The result of Google Play's check that the app is genuine: genuine, modified or unknown.</li>
     <li>Anonymous daily usage counts, with nothing that identifies you (see the Privacy Policy).</li>
     <li>Nothing is sold, and nothing is used for advertising. The app contains no ads and no analytics or
@@ -87,12 +95,13 @@
 
   <h2>Retention</h2>
   <ul>
-    <li>Threat events: deleted automatically after 90 days. Sender reports: kept for at most 180 days.</li>
+    <li>Records from checking installed apps: deleted automatically after 90 days. Reports of scam senders, from
+    early versions of the app: kept for at most 180 days. Server logs: at most 30 days.</li>
     <li>Account and subscription records: until you delete them in the app or ask us to.</li>
     <li>Free-trial fingerprints: for as long as the free trial is offered, including after you delete
     your data or your account.</li>
     <li>Scan history, findings and the quarantine: on your phone, removed when you uninstall. The short copy of
-    your reports: on our servers until you delete your account.</li>
+    your reports: on our servers until you delete your account (at most 4,000; after that, older ones are deleted).</li>
     <li>The File vault, and photos and videos from Vift AI's camera: encrypted on your phone only, never
     uploaded or backed up, removed when you uninstall.</li>
   </ul>
@@ -101,12 +110,14 @@
   <p>Under India's Digital Personal Data Protection Act 2023, the GDPR, the CCPA and similar laws you may
   ask to access, correct or delete your personal data, withdraw consent, and nominate someone to act for you.
   Use Settings → Privacy &amp; data → Delete my data in the app, or write to
-  <a href="mailto:support@viftaistudio.com">support@viftaistudio.com</a>. We respond within 30 days, and acknowledge
-  grievances within 48 hours.</p>
+  <a href="mailto:support@viftaistudio.com">support@viftaistudio.com</a>. We respond within 30 days, delete an account within 7 days when you ask by email, and acknowledge grievances
+    within 48 hours.</p>
 
   <h2>Where data is processed</h2>
   <p>Our servers are run by Render and Neon and may be located outside your country, including in the United
-  States. Purchases are processed by Google Play and verified by RevenueCat.
+  States. Purchases are processed by Google Play and verified by RevenueCat. Services that list known threats, and
+    public registers of website names, may be asked about a file's fingerprint or a site's name (see the Privacy
+    Policy).
   Emails we send you, such as a sign-up code, are sent by Brevo.</p>
 
   <h2>Payments</h2>
